@@ -16,7 +16,7 @@ const RegisterShow = lazy(() => import('./pages/RegisterShow'));
 const ProductDetail = lazy(() => import('./pages/ProductDetail'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const ShippingPolicy = lazy(() => import('./pages/ShippingPolicy'));
-const AboutUs = lazy(() => import('./pages/info/AboutUs'));
+const AboutUs = lazy(() => import('./pages/AboutUs'));
 const ContactUs = lazy(() => import('./pages/info/ContactUs'));
 const FAQ = lazy(() => import('./pages/info/FAQ'));
 const TrackOrder = lazy(() => import('./pages/info/TrackOrder'));
